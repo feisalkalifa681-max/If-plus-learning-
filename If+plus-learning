@@ -1,0 +1,4 @@
+capacitor.config.json
+package.json
+www/index.html
+.github/workflows/build-aab.yml
